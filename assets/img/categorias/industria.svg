@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" fill="none">
+  <defs>
+    <linearGradient id="indBg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#071120"/>
+      <stop offset="100%" stop-color="#13294B"/>
+    </linearGradient>
+    <pattern id="indGrid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M 40 0 L 0 0 0 40" fill="none" stroke="#38BDF8" stroke-opacity="0.07" stroke-width="1"/>
+    </pattern>
+  </defs>
+  <rect width="800" height="600" fill="url(#indBg)"/>
+  <rect width="800" height="600" fill="url(#indGrid)"/>
+  <!-- Floor perspective line -->
+  <line x1="0" y1="455" x2="800" y2="455" stroke="#38BDF8" stroke-opacity="0.25" stroke-width="2"/>
+  <!-- Industrial Facility & Precision Gears -->
+  <g transform="translate(130, 145)">
+    <!-- Factory structure -->
+    <path d="M20 310 V140 L120 95 V140 L220 95 V140 L320 95 V310 Z" fill="#0D1F38" stroke="#38BDF8" stroke-opacity="0.55" stroke-width="2.5"/>
+    <!-- Windows -->
+    <rect x="52" y="175" width="42" height="52" rx="3" fill="#38BDF8" fill-opacity="0.14" stroke="#38BDF8" stroke-opacity="0.4"/>
+    <rect x="152" y="175" width="42" height="52" rx="3" fill="#38BDF8" fill-opacity="0.14" stroke="#38BDF8" stroke-opacity="0.4"/>
+    <rect x="252" y="175" width="42" height="52" rx="3" fill="#38BDF8" fill-opacity="0.14" stroke="#38BDF8" stroke-opacity="0.4"/>
+    <!-- Crane / Machinery Arm -->
+    <path d="M360 310 V60 H515" stroke="#CBD5E1" stroke-opacity="0.55" stroke-width="4"/>
+    <line x1="360" y1="115" x2="425" y2="60" stroke="#CBD5E1" stroke-opacity="0.35" stroke-width="2.5"/>
+    <line x1="485" y1="60" x2="485" y2="145" stroke="#D4AF37" stroke-opacity="0.7" stroke-width="2.5"/>
+    <!-- Precision Gear 1 -->
+    <g transform="translate(465, 225)">
+      <circle cx="0" cy="0" r="62" fill="#0A1628" stroke="#38BDF8" stroke-width="3"/>
+      <circle cx="0" cy="0" r="38" fill="#132A4A" stroke="#D4AF37" stroke-opacity="0.7" stroke-width="2.5"/>
+      <circle cx="0" cy="0" r="14" fill="#38BDF8" fill-opacity="0.35"/>
+      <path d="M0 -72 V-58 M0 58 V72 M-72 0 H-58 M58 0 H72 M-51 -51 L-41 -41 M41 41 L51 51 M-51 51 L-41 41 M41 -41 L51 -51" stroke="#38BDF8" stroke-width="8" stroke-linecap="round"/>
+    </g>
+  </g>
+</svg>

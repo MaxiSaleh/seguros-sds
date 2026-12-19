@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" fill="none">
+  <defs>
+    <linearGradient id="agroSky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#0A1628"/>
+      <stop offset="55%" stop-color="#132A4A"/>
+      <stop offset="100%" stop-color="#1E3A5F"/>
+    </linearGradient>
+    <linearGradient id="agroField1" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0F2942"/>
+      <stop offset="100%" stop-color="#09192C"/>
+    </linearGradient>
+    <linearGradient id="agroSun" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#D4AF37" stop-opacity="0.45"/>
+      <stop offset="100%" stop-color="#D4AF37" stop-opacity="0"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="600" fill="url(#agroSky)"/>
+  <circle cx="580" cy="240" r="140" fill="url(#agroSun)"/>
+  <circle cx="580" cy="240" r="46" fill="#D4AF37" fill-opacity="0.3"/>
+  <!-- Horizon hills -->
+  <path d="M0 360 Q200 320 420 355 T800 340 L800 600 L0 600 Z" fill="url(#agroField1)"/>
+  <path d="M0 420 Q280 390 540 425 T800 410 L800 600 L0 600 Z" fill="#071322"/>
+  <!-- Subtle furrow lines -->
+  <path d="M0 470 Q320 445 800 480" stroke="#38BDF8" stroke-opacity="0.16" stroke-width="2"/>
+  <path d="M0 515 Q340 488 800 530" stroke="#38BDF8" stroke-opacity="0.12" stroke-width="2"/>
+  <path d="M0 560 Q360 535 800 575" stroke="#38BDF8" stroke-opacity="0.08" stroke-width="2"/>
+  <!-- Barn / Rural installation silhouette -->
+  <g transform="translate(510, 292)" opacity="0.9">
+    <path d="M0 55 L45 25 L90 55 V95 H0 Z" fill="#102542" stroke="#38BDF8" stroke-opacity="0.45" stroke-width="2"/>
+    <rect x="33" y="65" width="24" height="30" fill="#0A1628" stroke="#D4AF37" stroke-opacity="0.5" stroke-width="1.5"/>
+    <!-- Silo -->
+    <rect x="102" y="25" width="32" height="70" rx="4" fill="#102542" stroke="#38BDF8" stroke-opacity="0.45" stroke-width="2"/>
+    <path d="M102 28 C102 15, 134 15, 134 28" fill="#163257" stroke="#38BDF8" stroke-opacity="0.45" stroke-width="2"/>
+  </g>
+  <!-- Modern Tractor silhouette -->
+  <g transform="translate(175, 295)">
+    <!-- Cabin -->
+    <path d="M65 20 H125 L138 68 H55 Z" fill="#163257" stroke="#38BDF8" stroke-width="2.5"/>
+    <path d="M74 28 H118 L128 60 H65 Z" fill="#38BDF8" fill-opacity="0.16"/>
+    <!-- Engine hood -->
+    <path d="M138 48 H215 C222 48 226 54 226 62 V88 H138 Z" fill="#1D4ED8" fill-opacity="0.55" stroke="#38BDF8" stroke-width="2.5"/>
+    <!-- Exhaust -->
+    <path d="M158 48 V22 L166 16" stroke="#CBD5E1" stroke-width="3" stroke-linecap="round"/>
+    <!-- Rear Wheel -->
+    <circle cx="88" cy="100" r="38" fill="#0A1628" stroke="#38BDF8" stroke-width="4"/>
+    <circle cx="88" cy="100" r="18" fill="#163257" stroke="#D4AF37" stroke-width="2.5"/>
+    <!-- Front Wheel -->
+    <circle cx="202" cy="112" r="24" fill="#0A1628" stroke="#38BDF8" stroke-width="3.5"/>
+    <circle cx="202" cy="112" r="10" fill="#163257" stroke="#D4AF37" stroke-width="2"/>
+  </g>
+</svg>

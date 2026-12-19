@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" fill="none">
+  <defs>
+    <linearGradient id="otrosBg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0A1628"/>
+      <stop offset="100%" stop-color="#173054"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="600" fill="url(#otrosBg)"/>
+  <circle cx="400" cy="290" r="210" fill="#2563EB" fill-opacity="0.1"/>
+  <circle cx="400" cy="290" r="150" stroke="#38BDF8" stroke-opacity="0.2" stroke-width="1.5" stroke-dasharray="6 6"/>
+  <!-- Central Shield -->
+  <g transform="translate(320, 145)">
+    <path d="M80 10 L150 38 V96 C150 144 120 184 80 198 C40 184 10 144 10 96 V38 L80 10Z" fill="#0F213E" stroke="#38BDF8" stroke-width="3"/>
+    <path d="M80 28 L134 50 V95 C134 133 111 165 80 177 C49 165 26 133 26 95 V50 L80 28Z" stroke="#D4AF37" stroke-opacity="0.65" stroke-width="1.5"/>
+    <path d="M56 102 L73 119 L106 84" stroke="#38BDF8" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+  </g>
+  <!-- Orbiting Nodes: Transport, Caución, RC Profesional, Bicicletas -->
+  <g transform="translate(150, 210)">
+    <rect width="108" height="72" rx="14" fill="#0F213E" stroke="#38BDF8" stroke-opacity="0.45" stroke-width="2"/>
+    <path d="M26 42 H62 V26 H26 Z M62 32 H76 L82 38 V42 H62 Z" stroke="#CBD5E1" stroke-width="2" fill="none"/>
+    <circle cx="38" cy="48" r="5" stroke="#38BDF8" stroke-width="2"/>
+    <circle cx="72" cy="48" r="5" stroke="#38BDF8" stroke-width="2"/>
+  </g>
+  <g transform="translate(542, 210)">
+    <rect width="108" height="72" rx="14" fill="#0F213E" stroke="#38BDF8" stroke-opacity="0.45" stroke-width="2"/>
+    <path d="M36 44 H72 M42 26 H66 L70 44 H38 Z" stroke="#D4AF37" stroke-width="2" fill="none"/>
+    <circle cx="54" cy="35" r="4" fill="#38BDF8"/>
+  </g>
+  <g transform="translate(225, 385)">
+    <rect width="108" height="72" rx="14" fill="#0F213E" stroke="#38BDF8" stroke-opacity="0.45" stroke-width="2"/>
+    <circle cx="38" cy="44" r="10" stroke="#38BDF8" stroke-width="2"/>
+    <circle cx="70" cy="44" r="10" stroke="#38BDF8" stroke-width="2"/>
+    <path d="M38 44 L50 28 H64 L70 44 M50 28 L58 44" stroke="#CBD5E1" stroke-width="2" stroke-linecap="round"/>
+  </g>
+  <g transform="translate(467, 385)">
+    <rect width="108" height="72" rx="14" fill="#0F213E" stroke="#38BDF8" stroke-opacity="0.45" stroke-width="2"/>
+    <rect x="34" y="20" width="40" height="32" rx="4" stroke="#CBD5E1" stroke-width="2"/>
+    <line x1="42" y1="30" x2="66" y2="30" stroke="#38BDF8" stroke-width="2"/>
+    <line x1="42" y1="38" x2="60" y2="38" stroke="#38BDF8" stroke-width="2"/>
+  </g>
+</svg>
